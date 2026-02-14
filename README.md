@@ -1,2 +1,3 @@
-# Wanderlust-Mega-Project
+# django-notes-app
+
 test for pipeline
